@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_large">
+
+        <ImageView
+            android:id="@+id/contactPhoto"
+            android:layout_width="@dimen/avatar_size"
+            android:layout_height="@dimen/avatar_size"
+            android:layout_gravity="center_horizontal"
+            android:contentDescription="@string/contact_photo"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_gallery" />
+
+        <TextView
+            android:id="@+id/nameText"
+            style="@style/PhoneBookTitle"
+            android:gravity="center" />
+
+        <TextView
+            style="@style/PhoneBookLabel"
+            android:text="@string/phone" />
+
+        <TextView
+            android:id="@+id/phoneText"
+            style="@style/PhoneBookValue" />
+
+        <TextView
+            style="@style/PhoneBookLabel"
+            android:text="@string/email" />
+
+        <TextView
+            android:id="@+id/emailText"
+            style="@style/PhoneBookValue" />
+
+        <TextView
+            style="@style/PhoneBookLabel"
+            android:text="@string/address" />
+
+        <TextView
+            android:id="@+id/addressText"
+            style="@style/PhoneBookValue" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/callButton"
+            style="@style/PhoneBookButton"
+            android:text="@string/call" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/emailButton"
+            style="@style/PhoneBookButton"
+            android:text="@string/send_email" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/mapButton"
+            style="@style/PhoneBookButton"
+            android:text="@string/open_map" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/editButton"
+            style="@style/PhoneBookButton"
+            android:text="@string/edit_contact" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/deleteButton"
+            style="@style/PhoneBookButton"
+            android:text="@string/delete_contact" />
+
+    </LinearLayout>
+
+</ScrollView>

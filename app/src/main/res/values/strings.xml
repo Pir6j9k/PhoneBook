@@ -1,0 +1,46 @@
+<resources>
+
+    <string name="app_name">Телефонная книга</string>
+    <string name="contacts">Контакты</string>
+    <string name="search">Поиск по имени или номеру</string>
+    <string name="empty_contacts">Контакты не найдены</string>
+
+    <string name="add_contact">Добавить контакт</string>
+    <string name="new_contact">Новый контакт</string>
+    <string name="edit_contact">Редактировать контакт</string>
+    <string name="delete_contact">Удалить контакт</string>
+
+    <string name="name">Имя</string>
+    <string name="phone">Телефон</string>
+    <string name="email">Электронная почта</string>
+    <string name="address">Адрес</string>
+
+    <string name="contact_photo">Фото контакта</string>
+    <string name="select_photo">Выбрать фотографию</string>
+
+    <string name="call">Позвонить</string>
+    <string name="send_email">Написать письмо</string>
+    <string name="open_map">Открыть в картах</string>
+
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="name_required">Введите имя</string>
+    <string name="invalid_phone">Введите полный номер телефона</string>
+    <string name="invalid_email">Некорректная электронная почта</string>
+
+    <string name="no_email">Email не указан</string>
+    <string name="no_address">Адрес не указан</string>
+    <string name="not_specified">Не указано</string>
+    <string name="no_application">Подходящее приложение не найдено</string>
+
+    <string name="delete_confirmation">Вы действительно хотите удалить контакт?</string>
+    <string name="contact_saved">Контакт сохранён</string>
+
+    <string name="photo_cancelled">Фотография не выбрана</string>
+    <string name="photo_access_error">Нет доступа к фотографии</string>
+    <string name="permission_error">Недостаточно разрешений</string>
+    <string name="storage_error">Ошибка сохранения данных</string>
+
+</resources>
