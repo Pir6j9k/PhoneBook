@@ -24,4 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "PhoneBook"
 include(":app")
- 
+include(":lib")

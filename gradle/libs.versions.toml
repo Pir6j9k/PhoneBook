@@ -16,6 +16,7 @@ constraintlayout = "2.2.2"
 materialVersion = "1.12.0"
 recyclerview = "1.4.0"
 roomCompiler = "2.8.5"
+jetbrainsKotlinJvm = "2.2.10"
 
 [libraries]
 androidx-activity-ktx-v193 = { module = "androidx.activity:activity-ktx", version.ref = "activityKtxVersion" }
@@ -41,4 +42,5 @@ material-v1120 = { module = "com.google.android.material:material", version.ref 
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
+jetbrains-kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "jetbrainsKotlinJvm" }
 
